@@ -1,8 +1,8 @@
 # One Line, One Excuse
 
-![Python 3.13](https://img.shields.io/badge/python-3.13-blue)
-![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
-![make.fun](https://img.shields.io/badge/make.fun-bounty-green)
+[![make.fun · u-gendhis-one-line-one-excuse-cf344000](https://make.fun/badge/u-gendhis-one-line-one-excuse-cf344000.svg)](https://make.fun/bounty/u-gendhis-one-line-one-excuse-cf344000?utm_source=github&utm_medium=readme&utm_campaign=u-gendhis-one-line-one-excuse-cf344000)
+[![rank](https://make.fun/badge/u-gendhis-one-line-one-excuse-cf344000/Gyokuen01/u-gendhis-one-line-one-excuse-cf344000-entry/rank.svg)](https://make.fun/bounty/u-gendhis-one-line-one-excuse-cf344000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-gendhis-one-line-one-excuse-cf344000)
+[![reward](https://make.fun/badge/u-gendhis-one-line-one-excuse-cf344000/Gyokuen01/u-gendhis-one-line-one-excuse-cf344000-entry/reward.svg)](https://make.fun/bounty/u-gendhis-one-line-one-excuse-cf344000?utm_source=github&utm_medium=readme&utm_campaign=u-gendhis-one-line-one-excuse-cf344000)
 
 make.fun bounty entry for
 [One Line, One Excuse](https://make.fun/bounty/u-gendhis-one-line-one-excuse-cf344000)
